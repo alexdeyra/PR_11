@@ -1,0 +1,16 @@
+{
+  "Id": "1739621",
+  "Name": "\u0414\u0430\u0440\u044C\u044F",
+  "LastName": "\u041C\u0430\u0440\u0438\u043D\u043E\u0432\u0430",
+  "MiddleName": "\u0410\u043D\u0442\u043E\u043D\u043E\u0432\u043D\u0430",
+  "Birthday": "1995-11-23T00:00:00",
+  "PhoneNumber": "79089064678",
+  "AppointmentStories": [],
+  "FullName": "\u041C\u0430\u0440\u0438\u043D\u043E\u0432\u0430 \u0414\u0430\u0440\u044C\u044F \u0410\u043D\u0442\u043E\u043D\u043E\u0432\u043D\u0430",
+  "Age": 30,
+  "IsAdult": true,
+  "AgeDisplay": "30 \u043B\u0435\u0442 (\u0441\u043E\u0432\u0435\u0440\u0448\u0435\u043D\u043D\u043E\u043B\u0435\u0442\u043D\u0438\u0439)",
+  "FormattedPhoneNumber": "\u002B7 (908) 906-46-78",
+  "LastAppointmentDate": null,
+  "DaysSinceLastAppointment": -1
+}

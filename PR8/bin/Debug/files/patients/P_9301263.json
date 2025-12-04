@@ -1,0 +1,24 @@
+{
+  "Id": "9301263",
+  "Name": "\u0412\u043B\u0430\u0434\u0438\u0441\u043B\u0430\u0432",
+  "LastName": "\u0412\u043E\u0442\u0438\u043D\u0446\u0435\u0432",
+  "MiddleName": "\u041E\u043B\u0435\u0433\u043E\u0432\u0438\u0447",
+  "Birthday": "1999-07-22T00:00:00",
+  "PhoneNumber": "89225634879",
+  "AppointmentStories": [
+    {
+      "Date": "2025-12-02T09:56:54.08259+05:00",
+      "DoctorId": 12345,
+      "Diagnosis": "\u0425\u0440\u043E\u043D\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u041D\u0430\u0441\u043C\u043E\u0440\u043A",
+      "Recommendations": "\u043E\u0442\u043A\u0430\u0437\u0430\u0442\u044C\u0441\u044F \u043E\u0442 \u043A\u0430\u043F\u0435\u043B\u044C",
+      "IsValid": true
+    }
+  ],
+  "FullName": "\u0412\u043E\u0442\u0438\u043D\u0446\u0435\u0432 \u0412\u043B\u0430\u0434\u0438\u0441\u043B\u0430\u0432 \u041E\u043B\u0435\u0433\u043E\u0432\u0438\u0447",
+  "Age": 26,
+  "IsAdult": true,
+  "AgeDisplay": "26 \u043B\u0435\u0442 (\u0441\u043E\u0432\u0435\u0440\u0448\u0435\u043D\u043D\u043E\u043B\u0435\u0442\u043D\u0438\u0439)",
+  "FormattedPhoneNumber": "\u002B7 (922) 563-48-79",
+  "LastAppointmentDate": "2025-12-02T09:56:54.08259+05:00",
+  "DaysSinceLastAppointment": 0
+}

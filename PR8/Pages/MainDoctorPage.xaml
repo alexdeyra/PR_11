@@ -1,0 +1,128 @@
+﻿<Page x:Class="PR8.Pages.MainDoctorPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Главная страница"
+      Background="#F5FAFB">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" 
+                Background="#FFFFFF"
+                Padding="24"
+                BorderBrush="#E0E0E0"
+                BorderThickness="0,0,0,1">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel>
+                    <TextBlock Text="{Binding DoctorInfo}" 
+                               FontSize="20"
+                               FontWeight="Bold"
+                               Foreground="#2E3B4E"/>
+                    <TextBlock Text="{Binding DoctorId}" 
+                               FontSize="14"
+                               Foreground="#6E7A89"
+                               Margin="0,4,0,0"/>
+                </StackPanel>
+
+                <Button Grid.Column="1" 
+                        Content="ВЫЙТИ"
+                        Click="Logout_Click"
+                        Background="#E65A4F"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Padding="24,10"
+                        FontSize="14"
+                        FontWeight="Medium"
+                        Cursor="Hand"/>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1" Margin="24">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0" 
+                        Orientation="Horizontal" 
+                        Margin="0,0,0,24"
+                        HorizontalAlignment="Left">
+                <Button Content="СОЗДАТЬ ПАЦИЕНТА" 
+                        Click="CreatePatient_Click"
+                        Background="#33B8B1"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Padding="24,12"
+                        Margin="0,0,12,0"
+                        FontSize="14"
+                        FontWeight="Medium"
+                        Cursor="Hand"/>
+
+                <Button Content="НАЧАТЬ ПРИЕМ" 
+                        Click="StartAppointment_Click"
+                        Background="#33B8B1"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Padding="24,12"
+                        Margin="12,0,12,0"
+                        FontSize="14"
+                        FontWeight="Medium"
+                        Cursor="Hand"/>
+
+                <Button Content="ИЗМЕНИТЬ ИНФОРМАЦИЮ" 
+                        Click="EditPatient_Click"
+                        Background="Transparent"
+                        Foreground="#33B8B1"
+                        BorderThickness="0"
+                        Padding="24,12"
+                        Margin="12,0,0,0"
+                        FontSize="14"
+                        FontWeight="Medium"
+                        Cursor="Hand"/>
+            </StackPanel>
+
+            <Border Grid.Row="1" 
+                    Background="#FFFFFF"
+                    BorderBrush="#E0E0E0"
+                    BorderThickness="1">
+                <DataGrid x:Name="PatientsGrid"
+                          ItemsSource="{Binding Patients}"
+                          SelectedItem="{Binding SelectedPatient}"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          SelectionMode="Single"
+                          SelectionUnit="FullRow"
+                          GridLinesVisibility="None"
+                          HeadersVisibility="Column"
+                          BorderThickness="0"
+                          FontSize="14">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ID" 
+                                            Binding="{Binding Id}"
+                                            Width="100"/>
+                        <DataGridTextColumn Header="ФИО" 
+                                            Binding="{Binding FullName}"
+                                            Width="300"/>
+                        <DataGridTextColumn Header="Телефон" 
+                                            Binding="{Binding FormattedPhoneNumber}"
+                                            Width="200"/>
+                        <DataGridTextColumn Header="Возраст" 
+                                            Binding="{Binding AgeDisplay}"
+                                            Width="150"/>
+                        <DataGridTextColumn Header="Дата рождения" 
+                                            Binding="{Binding Birthday, StringFormat=dd.MM.yyyy}"
+                                            Width="150"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Border>
+        </Grid>
+    </Grid>
+</Page>
